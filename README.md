@@ -1,6 +1,7 @@
 # Modificador de audio
+Este proyecto es una suite interactiva en Bash basada en FFmpeg para procesar y gestionar audio. Permite aplicar efectos y transformaciones configurables (tono, velocidad, frecuencias, dinámica, fase, ruido y reverberación), e incluye utilidades adicionales, guardadas en Herramientas, como grabador de audio del sistema y descargador multimedia desde YouTube, entre otras herramientas.
 
-Script interactivo en Bash que utiliza **FFmpeg** para aplicar una combinación configurable de efectos y transformaciones a un archivo de audio. Permite modificar el tono, la velocidad, el espectro de frecuencias, la dinámica, la fase y añadir ruido o reverberación.
+A continuación, se detalla como funciona modificador.sh, el corazón del proyecto.
 
 > **Nota sobre el propósito y el uso:** el encabezado y los mensajes del script indican que fue concebido para alterar características del audio frente a sistemas de *fingerprinting* o detección automática de derechos de autor. No existe en el código ninguna garantía de que esas modificaciones eviten una detección, y cambiar un archivo no concede derechos sobre la obra ni autorización para usarla. Utilizá la herramienta únicamente con audio propio, autorizado o cuyo procesamiento esté permitido, y respetá las condiciones de las plataformas y la legislación aplicable.
 
