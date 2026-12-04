@@ -48,24 +48,24 @@ ffmpeg -filters | grep rubberband
 
 ## Instalación y ejecución
 
-1. Guardá `modificador-v2.sh` en el equipo.
+1. Guardá `modificador.sh` en el equipo.
 2. Abrí una terminal en el directorio donde se encuentra el archivo.
 3. Concedé permiso de ejecución:
 
    ```bash
-   chmod +x modificador-v2.sh
+   chmod +x modificador.sh
    ```
 
 4. Ejecutalo:
 
    ```bash
-   ./modificador-v2.sh
+   ./modificador.sh
    ```
 
 También se puede iniciar explícitamente con Bash:
 
 ```bash
-bash modificador-v2.sh
+bash modificador.sh
 ```
 
 ## Uso
@@ -160,4 +160,4 @@ Comprobá que el archivo de entrada exista, que sea legible, que el formato est�
 
 ## Alcance
 
-Este README describe el comportamiento implementado en `modificador-v2.sh`. No implica que los filtros garanticen un resultado perceptualmente transparente ni que permitan superar sistemas de reconocimiento de audio. El uso de música u otras grabaciones de terceros debe contar con los permisos correspondientes.
+Este README describe el comportamiento implementado en `modificador.sh`. No implica que los filtros garanticen un resultado perceptualmente transparente ni que permitan superar sistemas de reconocimiento de audio. El uso de música u otras grabaciones de terceros debe contar con los permisos correspondientes.
